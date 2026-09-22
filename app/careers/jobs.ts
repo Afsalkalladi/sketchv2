@@ -25,7 +25,7 @@ export const jobOpenings: JobOpening[] = [
     description:
       "Develop mechanical systems for our robotics and automation products, taking designs from initial concept through to a manufacturable, production-ready state.",
     location: "Hybrid / Kochi",
-    status: "open",
+    status: "closed",
     applyLink: "https://zrec.in/FPopT?source=CareerSite",
     applyEmail: "careers@sketchrobotics.in",
     applySubject: "Application – Mechanical Design Engineer",
