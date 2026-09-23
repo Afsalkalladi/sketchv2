@@ -91,10 +91,10 @@ const teamMembers: TeamMember[] = [
     details: ["Robotics Engineer", "Embedded Systems"],
   },
   {
-    name: "MOHSIN NASIR",
+    name: "LAKSHMI M",
     role: "ROBOTICS ENGINEER",
-    image: "/images/team/muhsin.png", // Replace with actual image path
-    linkedin: "https://www.linkedin.com/in/mohsin-nasir/",
+    image: "/images/team/lakshmi.png", // Replace with actual image path
+    linkedin: "http://linkedin.com/in/lakshmi-m-997795330",
     details: ["Technical Specialist", "Innovation Lead"],
   },
   {
@@ -113,7 +113,13 @@ const teamMembers: TeamMember[] = [
   },
 ];
 
-function TeamCard({ member, showLinkedin = true }: { member: TeamMember; showLinkedin?: boolean }) {
+function TeamCard({
+  member,
+  showLinkedin = true,
+}: {
+  member: TeamMember;
+  showLinkedin?: boolean;
+}) {
   return (
     <div className="relative group">
       <div className="relative w-[7rem] sm:w-[clamp(14rem,17vw,19rem)] rounded-[0.375rem] sm:rounded-[0.625rem] overflow-hidden border border-[#fafafa]/60 shadow-[0px_0px_20px_5px_rgba(255,255,255,0.10)] sm:shadow-[0px_0px_45.7px_15px_rgba(255,255,255,0.15)] bg-black">
@@ -223,7 +229,8 @@ function TeamSection() {
           <h2
             className="font-unbounded font-light text-[1.75rem] sm:text-[2rem] md:text-[2.375rem] lg:text-[clamp(2.375rem,3.2vw,3.5rem)] leading-[1.1] tracking-[0.125rem] sm:tracking-[0.1875rem] md:tracking-[0.25rem] relative z-10"
             style={{
-              background: "linear-gradient(90deg, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 100%)",
+              background:
+                "linear-gradient(90deg, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -258,7 +265,11 @@ function TeamSection() {
           </h2>
           <div className="grid grid-cols-3 sm:grid-cols-2 gap-3 sm:gap-8 md:gap-10 justify-items-center lg:justify-items-start">
             {mentors.map((member, index) => (
-              <TeamCard key={`mentor-${index}`} member={member} showLinkedin={false} />
+              <TeamCard
+                key={`mentor-${index}`}
+                member={member}
+                showLinkedin={false}
+              />
             ))}
           </div>
         </div>
@@ -278,8 +289,6 @@ function TeamSection() {
           </div>
         </div>
       </div>
-
-
     </section>
   );
 }
