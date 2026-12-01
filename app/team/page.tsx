@@ -91,13 +91,6 @@ const teamMembers: TeamMember[] = [
     details: ["Robotics Engineer", "Embedded Systems"],
   },
   {
-    name: "LAKSHMI M",
-    role: "ELECTRONICS ENGINEER",
-    image: "/images/team/lakshmi.png", // Replace with actual image path
-    linkedin: "http://linkedin.com/in/lakshmi-m-997795330",
-    details: ["Technical Specialist", "Innovation Lead"],
-  },
-  {
     name: "VARUN M N",
     role: "ELECTRICAL DESIGN ENGINEER",
     image: "/images/team/varun.png", // Replace with actual image path
