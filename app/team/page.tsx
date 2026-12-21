@@ -58,7 +58,7 @@ const mentors: TeamMember[] = [
 const teamMembers: TeamMember[] = [
   {
     name: "MUHAMMED SIYAD P",
-    role: "MENTOR",
+    role: "TECHNICAL ADVISOR",
     image: "/images/team/siyad.png",
     linkedin: "https://www.linkedin.com/in/muhammedsiyadp/",
     details: [
