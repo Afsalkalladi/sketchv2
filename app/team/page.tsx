@@ -57,19 +57,6 @@ const mentors: TeamMember[] = [
 // --- NEW DATA ARRAY FOR TEAM ---
 const teamMembers: TeamMember[] = [
   {
-    name: "MUHAMMED SIYAD P",
-    role: "TECHNICAL ADVISOR",
-    image: "/images/team/siyad.png",
-    linkedin: "https://www.linkedin.com/in/muhammedsiyadp/",
-    details: [
-      "Robotics Software Engineer",
-      "Expertise in control systems & autonomous navigation",
-      "4th place, WorldSkills 2022 (Mobile Robotics)",
-      "Led software integration, ERC 2024 (World Rank 18)",
-      "Research at IISc Bangalore | Robotics Engineer at Airbus",
-    ],
-  },
-  {
     name: "MUHAMMED SAJEEM",
     role: "HARDWARE ENGINEER",
     image: "/images/team/sajeem.png", // Replace with actual image path
