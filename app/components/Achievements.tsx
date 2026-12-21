@@ -47,49 +47,49 @@ const achievements: Achievement[] = [
   //   image: "/images/achievements/achievement-5.webp",
   // },
   {
-    id: 6,
+    id: 5,
     title: "IndiaSkills 2022 Champions",
     description:
       "Our CEO, Faisal, crowned IndiaSkills 2022 Champion, marking a win at the national level.",
     image: "/images/achievements/achievement-6.webp",
   },
   {
-    id: 7,
+    id: 6,
     title: "Flipkart Grid 6.0 Finalist",
     description:
       "Our COO, Romal Josbin, as a finalist at Flipkart Grid 6.0, one of India's leading innovation challenges.",
     image: "/images/achievements/achievement-7.webp",
   },
   {
-    id: 8,
+    id: 7,
     title: "Times of India Feature - ERC",
     description:
       "Our COO, Romal Josbin, was featured in The Times of India along with Team Horizon CUSAT after leading the team to World Rank 18 at the European Rover Challenge (ERC).",
     image: "/images/achievements/achievement-8.webp",
   },
   {
-    id: 9,
+    id: 8,
     title: "ISRO Scientist Appreciation",
     description:
       "Our COO, Romal Josbin, being appreciated by Dr. T. N. Suresh Kumar, retired Senior Space Scientist at ISRO, for leading Team Horizon at the European Rover Challenge.",
     image: "/images/achievements/achievement-9.webp",
   },
   {
-    id: 10,
+    id: 9,
     title: "Times of India Feature - HBAJA",
     description:
       "Our COO, Romal Josbin, featured in The Times of India along with Team Tarusa Motorsport CUSAT after leading the team to All India Rank 1 at SAE India HBAJA.",
     image: "/images/achievements/achievement-10.png",
   },
   {
-    id: 11,
+    id: 10,
     title: "Mathrubhumi Feature",
     description:
       "Our CEO, Faisal, was featured in Mathrubhumi for securing World Rank 4 at WorldSkills 2022.",
     image: "/images/achievements/achievement-11.webp",
   },
   {
-    id: 12,
+    id: 11,
     title: "Cash Award Recognition",
     description:
       "Our CEO, Faisal, receiving a cash award for securing World Rank 4 in Mobile Robotics at WorldSkills 2022.",
